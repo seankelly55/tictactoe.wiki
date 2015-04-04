@@ -4,4 +4,4 @@ Q1: Does this implementation require a database? No. You could use files or memo
 
 Q2: What does stateless mean?
 
-Every transaction from the client is atomic and <a href="http://www.restapitutorial.com/lessons/idempotency.html>idempotent</a>
+Every transaction from the client is atomic and <a href="http://www.restapitutorial.com/lessons/idempotency.html">idempotent</a>
